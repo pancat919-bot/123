@@ -1,0 +1,5 @@
+{
+  "name": "Discord Clone",
+  "description": "A fully functional Discord clone with server navigation, channel switching, and AI-powered chat interactions.",
+  "requestFramePermissions": []
+}

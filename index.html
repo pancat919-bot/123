@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discord Clone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              discord: {
+                darkest: '#1E1F22', // Server list
+                darker: '#2B2D31',  // Channel list
+                dark: '#313338',    // Chat background
+                light: '#383A40',   // Hover/Input
+                blurple: '#5865F2', // Brand color
+                green: '#23A559',
+                red: '#DA373C',
+                text: {
+                  normal: '#DBDEE1',
+                  muted: '#949BA4',
+                  header: '#F2F3F5'
+                },
+                divider: '#1E1F22' // Separator
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom Scrollbar to match Discord's look */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+        background-color: #2B2D31;
+      }
+      ::-webkit-scrollbar-thumb {
+        background-color: #1A1B1E;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-track {
+        background-color: #2B2D31;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-discord-dark text-discord-text-normal overflow-hidden select-none">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
